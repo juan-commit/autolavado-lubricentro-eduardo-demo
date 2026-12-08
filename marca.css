@@ -1,0 +1,24 @@
+
+.eduardo-wordmark{
+  display:flex;flex-direction:column;gap:3px;min-width:0;
+  color:#fff;font-family:"Plus Jakarta Sans",system-ui,sans-serif;
+}
+.site-footer .eduardo-wordmark small,
+body .eduardo-wordmark small{
+  display:block;margin:0;color:#f1f4fc;font-size:clamp(.66rem,1.1vw,.79rem);
+  font-weight:700;line-height:1.12;letter-spacing:0;
+}
+body .eduardo-wordmark strong{
+  display:block;margin:0;color:#fff;font-size:clamp(1.16rem,2.15vw,2rem);
+  font-weight:800;letter-spacing:.012em;line-height:1;text-transform:uppercase;
+}
+body > header .brand img,.site-footer .footer-brand img,.proposal-admin header .brand .brand-mark{
+  width:clamp(52px,6vw,75px);height:auto;aspect-ratio:752/684;object-fit:contain;
+  background:none;clip-path:none;flex:none;
+}
+.proposal-admin header .brand{display:flex;align-items:center;gap:10px;width:auto}
+@media(max-width:480px){
+  body > header .brand,.proposal-admin header .brand{gap:7px}
+  .proposal-admin header .brand .brand-mark{width:48px}
+  .proposal-admin header nav > a:last-child{text-align:right;font-size:.83rem}
+}
